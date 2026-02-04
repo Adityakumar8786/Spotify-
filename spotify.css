@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: antiquewhite;
+}
+nav{
+    font-family: "Varela Round", sans-serif;
+    height: 65px;
+    background-color: black;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none; 
+    /* to remove dots */
+    color: white;
+    align-items: center;
+}
+
+nav ul li {
+    padding-left: 12px ;
+}
+.brand img{
+    width: 45px;
+    padding-right: 8px;
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-size: 27px;
+    font-weight: bolder;
+}
+.container{
+    height:75vh;
+}
+.buttom{
+    background-color: black;
+    position: sticky;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    flex-direction: column;
+}
+#rangee{
+    width:80vw;
+    cursor: pointer;
+}
+.icons{
+    margin: 15px 0px;
+    display: inline-block;
+}
+
+.icons i{
+    cursor: pointer;
+    margin-right : 6px ;
+    margin-left : 6px ;
+}
+
+.container{
+    background-color: black;
+    color: white;
+    width : 70%;
+    margin: 23px auto ;
+    display: flex;
+    border-radius: 12px;
+    background-image: url('images.png');
+    background-size: cover;
+    flex-direction: column;
+}
+
+.songlist{
+    height : 100px ;
+    display: flex;
+    color: black;
+    background-color: white ; 
+    justify-content: space-between;
+    align-items: center;
+    width: 450px;
+    font-size: 25px;
+    border-radius: 15px;
+    margin: 10px;
+}
+
+.songlist img {
+height : 90px ;
+border-radius: 50%;
+}
+
+.songinfo{
+    position: absolute;
+    left: 10vw;
+    font-family: "varela round";
+}
+.songinfo img{
+height : 40px;
+width :100%;
+margin-left: 7.5px;
+}
+
